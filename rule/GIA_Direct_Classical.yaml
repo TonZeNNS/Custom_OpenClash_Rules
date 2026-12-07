@@ -43,6 +43,7 @@ payload:
   - DOMAIN-SUFFIX,mercedes-benz.com
 
   # 旧规则里的冷门站
+  - DOMAIN-KEYWORD,gjd.icxh
   - DOMAIN-KEYWORD,xiaodiss
   - DOMAIN-SUFFIX,52poke.com
   - DOMAIN-SUFFIX,doordu.com
