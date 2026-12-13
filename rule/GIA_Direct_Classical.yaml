@@ -29,6 +29,9 @@ payload:
   - DOMAIN,movie.douban.com
   - DOMAIN-SUFFIX,themoviedb.org
 
+  # 摄影 / 光学器材
+  - DOMAIN-SUFFIX,nisioptics.com
+
   # Samsung / Galaxy
   - DOMAIN,galaxystore.samsung.com
   - DOMAIN-SUFFIX,galaxyappstore.com
